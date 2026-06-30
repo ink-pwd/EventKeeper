@@ -192,7 +192,7 @@ This project was created to practice:
 
 ## 🎥 Video Overview
 
-Soon
+[![Микросервис EventKeeper. Golang.](https://github.com/user-attachments/assets/b9fdfbd0-1dbc-4118-a54d-3b44b5192c9b)](https://youtu.be/qPx7dIKWwrs)
 
 ---
 
